@@ -1,0 +1,114 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+download_logs.log
+download_reports.log
+nse_downloader.log
+report_downloader.log
+process_log.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+users.db
+
+# Credentials & Tokens
+credentials.json
+token.pickle
+*.pem
+*.key
+config.ini
+.env
+
+# Downloaded Reports & Data
+reports/
+ouput images/
+*.csv
+*.dat
+*.DAT
+*.dbf
+*.doc
+*.docx
+*.pdf
+*.xls
+*.xlsx
+*.zip
+*.txt
+
+# Chrome Driver (if downloaded)
+driver/
+chromedriver.exe
+*.exe
+
+# Images (except sample/demo images)
+*.jpg
+*.jpeg
+*.png
+back11.jpg
+back12.jpeg
+stock.jpeg
+resized_image.png
+resized_image1.png
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+*.ipynb
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Streamlit
+.streamlit/
